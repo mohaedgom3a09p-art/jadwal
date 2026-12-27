@@ -1,0 +1,15 @@
+{
+  "name": "jadwal",
+  "version": "1.0.0",
+  "description": "مولّد جدول المحاضرات: توزيع من غير تعارضات وتقرير للقاعات الفاضية",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:py": "python3 -m unittest discover -s server/tests",
+    "serve": "python3 -m http.server 8200"
+  },
+  "keywords": ["timetable", "scheduling", "constraint-solver", "arabic", "university", "education"],
+  "author": "Hassan El-Tahan",
+  "license": "MIT"
+}
